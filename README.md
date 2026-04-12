@@ -1,26 +1,134 @@
-# AI Mock Interview Application
+#  Qunatix – AI-Powered Career Platform
 
-This project is a full-stack web application that allows users to practice job interviews with an AI powered by the Gemini API. It features voice-to-text for answering questions, text-to-speech for hearing the interviewer, and a dynamic 3D visualizer.
+Qunatix is a student-focused platform designed to help users prepare, improve, and get hired using AI-driven tools.
 
-## Project Structure
+---
 
-* **/client**: Contains the React frontend application (built with Vite).
-* **/server**: Contains the Node.js and Express backend server.
+##  Features
 
-## Prerequisites
+### ATS Resume Checker
+- Upload resume
+- Match with job description
+- Get ATS score
+- AI-based suggestions
 
-* [Node.js](https://nodejs.org/) (version 18.x or later recommended)
-* [npm](https://www.npmjs.com/) (usually comes with Node.js)
-* A valid Gemini API key from [Google AI Studio](https://aistudio.google.com/app/apikey).
+---
 
-## Setup & Installation
+###  AI Interview Preparation
+- Practice interview questions
+- AI-generated responses
+- Improve communication skills
 
-Follow these steps to get the application running on your local machine.
+---
 
-### 1. Backend Server Setup
+### Resume Generator
+- Generate resume from LinkedIn / GitHub
+- Clean and professional format
 
-First, navigate into the `server` directory and install the necessary dependencies.
+---
 
+### Internship Finder *(Coming Soon)*
+- Find internships based on skills
+
+---
+
+### Company Preparation *(Coming Soon)*
+- Company-specific preparation content
+- Interview resources
+
+---
+
+## Tech Stack
+
+**Frontend**
+- React.js
+- Vite
+- Tailwind CSS
+
+**Backend / AI**
+- Python (Streamlit)
+- Google Gemini API
+- LangChain
+
+**Other Tools**
+- FAISS (Vector DB)
+- Git & GitHub
+
+---
+
+## Installation & Setup
+
+### 1. Clone the repository
+```bash
+git clone https://github.com/mittalyash616/Qunatix.git
+cd Qunatix
+```
+
+---
+
+### 2. Install dependencies (Frontend)
+```bash
+cd client
+npm install
+npm run dev
+```
+
+---
+
+### 3. Setup Backend
 ```bash
 cd server
-npm install
+python -m venv venv
+venv\Scripts\activate
+pip install -r requirements.txt
+```
+
+---
+
+### 4. Add Environment Variables
+Create a `.env` file:
+
+```env
+GOOGLE_API_KEY=your_api_key
+```
+
+---
+
+### 5. Run Backend
+```bash
+streamlit run app.py
+```
+
+---
+
+## 📁 Project Structure
+
+```
+Qunatix/
+├── client/
+├── server/
+├── README.md
+```
+
+---
+
+---
+
+## 🚧 Future Improvements
+- Advanced ATS scoring
+- Resume optimization suggestions
+- Job recommendations
+- Authentication system
+
+---
+
+## 🤝 Contributing
+1. Fork the repo
+2. Create a new branch
+3. Make changes
+4. Submit a Pull Request
+
+---
+
+## ⭐ Support
+Give this repo a star if you like it!
