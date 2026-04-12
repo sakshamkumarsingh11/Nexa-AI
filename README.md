@@ -32,7 +32,7 @@ Qunatix is a student-focused platform designed to help users prepare, improve, a
 
 ---
 
-### Company Preparation *(Coming Soon)*
+### Company Preparation
 - Company-specific preparation content
 - Interview resources
 
