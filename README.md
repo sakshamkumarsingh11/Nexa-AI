@@ -1,134 +1,181 @@
-#  Qunatix – AI-Powered Career Platform
+# PlaceMate AI
 
-Qunatix is a student-focused platform designed to help users prepare, improve, and get hired using AI-driven tools.
+PlaceMate AI is an AI-powered career preparation platform designed to help students prepare for placements, internships, and technical interviews through personalized insights, interview practice, resume optimization, and project analysis.
 
----
+## Overview
 
-##  Features
+PlaceMate AI brings together multiple career preparation tools into a single platform, helping students improve their resumes, prepare for interviews, analyze projects, and gain AI-driven career insights.
 
-### ATS Resume Checker
-- Upload resume
-- Match with job description
-- Get ATS score
-- AI-based suggestions
+## Features
 
----
+### AI Mock Interviews
+- AI-powered interview simulations
+- Personalized feedback and evaluation
+- Technical and behavioral interview preparation
+- Company-specific interview practice
 
-###  AI Interview Preparation
-- Practice interview questions
-- AI-generated responses
-- Improve communication skills
-
----
+### ATS Resume Analyzer
+- Resume upload and analysis
+- Job description matching
+- ATS compatibility scoring
+- Resume improvement recommendations
 
 ### Resume Generator
-- Generate resume from LinkedIn / GitHub
-- Clean and professional format
+- Generate resumes tailored to job descriptions
+- Professional formatting
+- GitHub project integration
+- PDF export support
 
----
+### GitHub Repository Analysis
+- Repository analysis using GitIngest
+- Project summarization
+- Technology extraction
+- Developer profile insights
 
-### Internship Finder *(Coming Soon)*
-- Find internships based on skills
-
----
+### LinkedIn Insights
+- LinkedIn profile analysis
+- Career-focused recommendations
+- Content evaluation and insights
 
 ### Company Preparation
-- Company-specific preparation content
-- Interview resources
+- Company-specific interview resources
+- Interview preparation guidance
+- Placement-focused learning material
+
+### Internship Discovery
+- Internship exploration tools
+- Skill-based opportunity recommendations
 
 ---
 
-## Tech Stack
+## Technology Stack
 
-**Frontend**
+### Frontend
 - React.js
 - Vite
 - Tailwind CSS
+- GSAP
 
-**Backend / AI**
-- Python (Streamlit)
-- Google Gemini API
-- LangChain
+### Backend
+- Node.js
+- Express.js
+- FastAPI
 
-**Other Tools**
-- FAISS (Vector DB)
-- Git & GitHub
+### AI & Integrations
+- Groq API
+- Google Gemini
+- GitIngest
+- PyPDF2
+
+### Additional Tools
+- Tectonic PDF Engine
+- Git
+- GitHub
 
 ---
 
-## Installation & Setup
+## Architecture
 
-### 1. Clone the repository
+The platform consists of three major components:
+
+1. React-based frontend application
+2. Node.js API layer for AI interactions
+3. FastAPI backend for document processing and repository analysis
+
+---
+
+## Installation
+
+### Clone the Repository
+
 ```bash
-git clone https://github.com/mittalyash616/Qunatix.git
-cd Qunatix
+git clone https://github.com/sakshamkumarsingh11/Placemate-AI.git
+cd Placemate-AI
 ```
 
----
+### Frontend Setup
 
-### 2. Install dependencies (Frontend)
 ```bash
 cd client
 npm install
 npm run dev
 ```
 
----
+### Node.js Server Setup
 
-### 3. Setup Backend
 ```bash
 cd server
+npm install
+npm start
+```
+
+### FastAPI Backend Setup
+
+```bash
+cd backend
+
 python -m venv venv
+
+# Windows
 venv\Scripts\activate
+
 pip install -r requirements.txt
+
+uvicorn main:app --reload
 ```
 
 ---
 
-### 4. Add Environment Variables
-Create a `.env` file:
+## Environment Variables
+
+Create a `.env` file and configure the required API keys:
 
 ```env
-GOOGLE_API_KEY=your_api_key
+GROQ_API_KEY=your_key
+GEMINI_API_KEY=your_key
 ```
 
 ---
 
-### 5. Run Backend
-```bash
-streamlit run app.py
-```
+## Project Structure
 
----
-
-## 📁 Project Structure
-
-```
-Qunatix/
+```text
+Placemate-AI/
 ├── client/
 ├── server/
-├── README.md
+├── backend/
+└── README.md
 ```
 
 ---
 
----
+## Future Enhancements
 
-## 🚧 Future Improvements
+- Real-time voice-based interviews
+- Authentication and user profiles
+- Interview history and analytics
 - Advanced ATS scoring
-- Resume optimization suggestions
-- Job recommendations
-- Authentication system
+- Personalized learning recommendations
+- Job and internship recommendation system
 
 ---
 
-## 🤝 Contributing
-1. Fork the repo
-2. Create a new branch
-3. Make changes
-4. Submit a Pull Request
+## Team
+
+- Saksham Kumar Singh
+- Yash Mittal
+- Vivek Nath Tiwari
+- Om Negi
+- Pratyush Dev
 
 ---
 
-## ⭐ Support
-Give this repo a star if you like it!
+## License
+
+This project is intended for educational and research purposes.
+
+---
+
+## Repository
+
+https://github.com/sakshamkumarsingh11/Placemate-AI
